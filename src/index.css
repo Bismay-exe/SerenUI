@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-western: "Western Highland", sans-serif;
+  --font-haberga: "haberga", sans-serif;
+  --font-ebony: "Ebonys Revenge", sans-serif;
+  --font-natteravn: "Natteravn Rough", sans-serif;
+  --font-rockinsoda: "Rockinsoda", sans-serif;
+  --font-playfair: "Playfair Display", serif;
+  --font-outfit: "Outfit", sans-serif;
+  --font-fira: "Fira Code", monospace;
+}
+
+@font-face {
+  font-family: "Western Highland";
+  src: url("/fonts/Western Highland.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "haberga";
+  src: url("/fonts/haberga.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Ebonys Revenge";
+  src: url("/fonts/Ebonys-Revenge-List.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Natteravn Rough";
+  src: url("/fonts/Natteravn-Rough.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Rockinsoda";
+  src: url("/fonts/Rockinsoda.ttf") format("truetype");
+}
+
+.text-outline {
+  -webkit-text-stroke: 1px #000;
+}
+
+.text-mask {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_GFwXO9YDms9tVUylBJ7Qa6VsvMziUb_Fnw&s");
+  background-size: cover;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.bg-clip-text {
+  -webkit-background-clip: text;
+}
